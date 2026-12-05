@@ -1,8 +1,38 @@
 {
  "profile": "aditjh",
  "profileUrl": "https://letterboxd.com/aditjh/",
- "updated": "2026-12-02T17:28:19.253Z",
+ "updated": "2026-12-05T23:08:28.566Z",
  "entries": [
+  {
+   "id": "review-1617160940",
+   "title": "Mean Girls",
+   "year": "2004",
+   "tmdbId": 10625,
+   "watched": "2026-12-05",
+   "rating": 4.5,
+   "rewatch": false,
+   "liked": true,
+   "review": "'\"IT'S SOO FETCH\". im knowing that it would be my fav movie from the first 10 min. you just cant deny the early 00s movie vibes in this. it just soo iconic. like, every character got its own iconic and on point line to shine. and now i regret not watching it sooner.",
+   "spoiler": false,
+   "url": "https://letterboxd.com/aditjh/film/mean-girls/",
+   "lbPoster": "https://a.ltrbxd.com/resized/film-poster/4/6/0/4/9/46049-mean-girls-0-600-0-900-crop.jpg?v=e6378abb7b",
+   "poster": "/2ZkuQXvVhh45uSvkBej4S7Ix1NJ.jpg"
+  },
+  {
+   "id": "review-1617144304",
+   "title": "Street Fighter",
+   "year": "2026",
+   "tmdbId": 1153576,
+   "watched": "2026-12-05",
+   "rating": 3,
+   "rewatch": false,
+   "liked": false,
+   "review": "damnn its cool but sometimes its cringe as hell",
+   "spoiler": false,
+   "url": "https://letterboxd.com/aditjh/film/street-fighter-2026/",
+   "lbPoster": "https://a.ltrbxd.com/resized/film-poster/1/0/4/0/2/9/0/1040290-street-fighter-2026-0-600-0-900-crop.jpg?v=5cc9002644",
+   "poster": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg"
+  },
   {
    "id": "review-1611249412",
    "title": "A Better Tomorrow",
